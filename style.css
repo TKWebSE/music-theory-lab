@@ -1,0 +1,78 @@
+*{box-sizing:border-box}
+:root{--ink:#292644;--violet:#6344cf;--line:#e5e2f0}
+body{margin:0;color:var(--ink);background:#f7f7fc;font:16px/1.7 "Yu Gothic UI",sans-serif}
+.wrap{width:min(1040px,92%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+header .wrap,nav,.row,.hero,.coach{display:flex;align-items:center;gap:12px}
+header .wrap{justify-content:space-between;min-height:80px}
+button,select{font:inherit;font-weight:650;color:inherit;background:white;border:1px solid var(--line);padding:10px 17px;border-radius:13px;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--violet);filter:brightness(.97)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible{outline:3px solid #df8c21}
+header button{border:none;font-size:15px}
+.logo{font:bold 21px Georgia;padding:0}
+.logo b,#settings{font-size:23px}
+.logo b{display:inline-block;background:var(--violet);color:white;padding:7px 10px;border-radius:13px;margin-right:6px}
+.active,.tag{background:#eeeaff;color:#5938be}
+main{padding:36px 0 70px}
+.hero{background:radial-gradient(circle at 76% 96%,#816ada,transparent 46%),linear-gradient(120deg,#29234e,#53409e);color:white;position:relative;isolation:isolate;overflow:hidden;justify-content:space-between;padding:36px 6%;border-radius:28px}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle,#ffffff73 1px,transparent 1.6px) 0 0/91px 79px,radial-gradient(circle,#ffdb8977 1px,transparent 2px) 0 0/131px 103px}
+.hero img{width:245px;filter:drop-shadow(0 12px 16px #27175545)}
+.hero p{color:#e7e2ff;margin:6px 0 24px}
+.hero small{color:#ffe09a}
+small{font-weight:700;letter-spacing:.12em;color:#7258bb}
+h1,h2,h3,p{margin:8px 0 16px}
+h1{font-size:clamp(26px,3.3vw,40px);line-height:1.35}
+h2{font-size:22px}
+h3{font-size:20px}
+.primary{background:var(--violet);color:white;border-color:transparent}
+.gold{background:#ffda76;border:none;color:#362852;padding:13px 25px}
+.section{margin:30px 0 15px;justify-content:space-between}
+.section h2{margin:0}
+.cards,.split,.chords,.slots{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+article,dialog,.card{background:white;padding:24px;border-radius:22px;border:1px solid var(--line);box-shadow:0 5px 16px #36265e06;color:inherit}
+.card{text-align:left;position:relative}
+.card p,article p,.muted{color:#66627e;font-weight:400}
+.icon{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:16px;font: bold 24px Georgia;background:#eee8ff;color:#6c43b6;margin-bottom:10px}
+.card:nth-child(2) .icon{background:#ffefd3;color:#995d16}
+.card:nth-child(3) .icon{background:#d9f5eb;color:#14725c}
+.card small{float:right;margin-top:10px}
+.link{color:var(--violet);font-weight:700}
+.row{flex-wrap:wrap}
+.split{grid-template-columns:1.1fr 1fr;margin:18px 0}
+.coach{margin:16px 0;background:#efeaff;padding:12px 20px;border-radius:20px}
+.coach img{width:82px;height:82px}
+.coach strong{display:block;color:#6141b8}
+svg{width:100%;max-height:155px;display:block}
+.keys{position:relative;display:flex;height:132px;margin:12px 0}
+.keys span{flex:1;display:flex;justify-content:center;align-items:end;border:1px solid #bbb7d0;border-radius:0 0 7px 7px;padding-bottom:5px;font-size:13px}
+.keys .black{position:absolute;width:8%;height:60%;background:#302d48;color:white}
+.keys .on,.keys .black.on{background:var(--violet);color:white;font-weight:bold;border-bottom:6px solid #ffce5d}
+.chords{grid-template-columns:repeat(7,1fr);gap:7px}
+.chords button{font-size:20px;padding:10px 2px}
+.chords span{display:block;font-size:14px}
+.slots{grid-template-columns:repeat(4,1fr);margin:15px 0;gap:6px}
+.slots button{padding:10px 3px}
+.now{background:#ffe195;opacity:1!important}
+#notice{color:#a23332}
+.quiz{text-align:center;max-width:700px;margin:auto}
+.quiz .row{justify-content:center;margin:20px 0}
+dialog::backdrop{background:#21184670}
+@media(max-width:730px){
+header .wrap{flex-wrap:wrap;padding:10px 0;gap:4px}
+nav{order:3;width:100%;justify-content:space-between;gap:0}
+nav button{padding:9px;font-size:14px}
+.cards,.split{grid-template-columns:1fr}
+main{padding-top:18px}
+.hero{padding:24px 18px;display:block}
+.hero img{position:absolute;width:105px;right:2px;bottom:10px;z-index:-1}
+.hero p{max-width:75%;font-size:14px}
+.hero h1{max-width:85%}
+.gold{padding:12px}
+.chords{grid-template-columns:repeat(4,1fr)}
+article,.card{padding:16px}
+.row{gap:7px}
+button{font-size:14px;padding:11px}
+.coach{padding:10px;font-size:14px}
+.coach img{width:58px;height:58px}
+}
